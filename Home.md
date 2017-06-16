@@ -8,9 +8,14 @@
 
 5. unzip exampleConfiguration
 
-6. From dashboard open collection browser (for help: http://exist-db.org/exist/apps/doc/uploading-files.xml)
+6. From dashboard open Collection Browser (for help: http://exist-db.org/exist/apps/doc/uploading-files.xml)
 
 7. In apps-directory put theater-data and theater-data-exs
 
 8. Start TheaterTool application from Dashboard 
 
+----------------------------------------------------
+
+For own Tool Configuration theater-data/dbStructure.xml must be edit.
+in Collection Browser double-click for dbStructure.xml. File will be opened in a editor.
+After editing and save, please reload TheaterTool-Tab in browser. For more information, please show documentation.
