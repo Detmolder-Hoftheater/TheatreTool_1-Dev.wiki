@@ -28,7 +28,7 @@ For show facsimiles is a Leaflet library is used. Images must be cut for it. You
 
 For show facsimiles in sources db structure as in example must be created. 
 
-"Vertaktung" -> *SourceID*,
+"vertaktung" -> *SourceID*,
 
-"LeafletImages" -> create folders from target-attribute in source file 
+"leafletImages" -> create folders from target-attribute in source file 
 (e.g. edition-HT_Bettelstudent/edirom_source_c65a5184-288f-4fcc-9ccc-32578ad5c4fd/MUS-N_237_PARTITUR_I_001)
