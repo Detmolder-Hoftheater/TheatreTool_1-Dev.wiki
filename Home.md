@@ -9,6 +9,7 @@
 5. unzip exampleConfiguration
 
 6. From dashboard open Collection Browser (for help: http://exist-db.org/exist/apps/doc/uploading-files.xml)
+or open from dashboard Java Admin Client
 
 7. In apps-directory put theater-data and theater-data-exs
 
