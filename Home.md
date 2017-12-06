@@ -32,4 +32,6 @@ For show facsimiles in sources db structure must be created (as in example confi
 "vertaktung" -> *SourceID*,
 
 "leafletImages" -> create folders from target-attribute in source file 
-(e.g. edition-HT_Bettelstudent/edirom_source_c65a5184-288f-4fcc-9ccc-32578ad5c4fd/MUS-N_237_PARTITUR_I_001)
+(e.g. edition-HT_Bettelstudent/edirom_source_c65a5184-288f-4fcc-9ccc-32578ad5c4fd/MUS-N_237_PARTITUR_I_001).
+
+Please proof target-attributes for correct path in "vertaktung" -> *SourceID*.
