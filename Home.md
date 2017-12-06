@@ -18,16 +18,16 @@ or open from dashboard Java Admin Client
 ----------------------------------------------------
 
 For own Tool Configuration theater-data/dbStructure.xml must be edit.
-in Collection Browser double-click for dbStructure.xml. File will be opened in a editor.
+In Collection Browser double-click for dbStructure.xml. File will be opened in an editor.
 After editing and save, please reload TheaterTool-Tab in browser. For more information, please show documentation.
 
 ------------------------------------
 
-For show facsimiles is a Leaflet library is used. Images must be cut for it. You can install https://github.com/Edirom/cutImages for tilling images.
+For show facsimiles a Leaflet library is used. Images must be cut for it. You can install https://github.com/Edirom/cutImages for tilling images.
 
 ----------------------------------------
 
-For show facsimiles in sources db structure as in example must be created. 
+For show facsimiles in sources db structure must be created (as in example configuration). 
 
 "vertaktung" -> *SourceID*,
 
